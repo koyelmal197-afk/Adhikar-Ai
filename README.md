@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://files.catbox.moe/xt0a33.png" alt="Adhikar AI Banner" width="100%" />
+</p>
+
 # ⚖️ Adhikar AI (अधिकार AI) — Indian Citizen Legal Shield & Welfare Radar
 
 **Adhikar AI** is a comprehensive, full-stack civic intelligence and legal defense platform designed for Indian citizens. It unifies codified Indian statutory law, real-time legal news, automated RTI and consumer court petition generators, criminal defense zero-FIR drafting (under BNSS / BNS 2023), voice-assisted form filling, and welfare scheme eligibility discovery.
